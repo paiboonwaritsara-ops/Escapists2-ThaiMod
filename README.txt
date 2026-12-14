@@ -1,0 +1,1 @@
+B0.2 browser prototype. Upload index.html to GitHub Pages or open locally if browser supports it. Select original OBB, not APK. Save output separately. No Thai font changes. Browser output not yet tested. Original file untouched.
